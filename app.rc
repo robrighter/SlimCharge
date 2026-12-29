@@ -1,0 +1,17 @@
+#include <windows.h>
+101 DIALOGEX 0,0,298,219
+STYLE DS_SETFONT | DS_CENTER | WS_CAPTION | WS_SYSMENU | DS_MODALFRAME
+CAPTION "SlimCharge   |   Preview 0.1"
+FONT 10,"Segoe UI"
+BEGIN
+ LTEXT "BATTERY   /   LIVE", -1,14,12,260,11
+ LTEXT "Checking...", 10,14,27,270,14
+ CONTROL "",11,"msctls_progress32",WS_CHILD | WS_VISIBLE,14,44,270,8
+ LTEXT "",12,14,60,270,26
+ GROUPBOX "Charging window", -1,10,89,278,71
+ PUSHBUTTON "Protect   75 - 80%",20,18,104,123,23
+ PUSHBUTTON "Full   95 - 100%",21,155,104,123,23
+ LTEXT "Experimental. The firmware may retain changes after restart.",-1,19,134,260,22
+ LTEXT "Windows reports charging activity. The configured limit cannot be read back.",-1,14,167,270,24
+ DEFPUSHBUTTON "Close",IDCANCEL,220,193,64,18
+END
