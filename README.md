@@ -2,7 +2,7 @@
 
 **Keep your Lenovo Yoga Slim 7x plugged in and request an 80% charge limit on Windows 11 ARM64.**
 
-[Download v0.1.0 preview](https://github.com/robrighter/SlimCharge/releases/tag/v0.1.0) | [Compatibility](#compatibility) | [Quick start](#quick-start) | [Build from source](#build-and-test)
+[Download source](https://github.com/robrighter/SlimCharge/archive/refs/heads/main.zip) | [Compatibility](#compatibility) | [Quick start](#quick-start) | [Build from source](#build-and-test)
 
 SlimCharge is a small, portable Windows app for the Snapdragon X Elite Yoga Slim 7x. It uses the Qualcomm driver already on the laptop. There is no installer, background service, scheduled task, telemetry or separate driver.
 
@@ -33,13 +33,8 @@ The app stays read-only if a compatibility check fails. Restart after pending dr
 
 ## Quick start
 
-1. Download **SlimCharge-0.1.0-arm64.zip** and its **.sha256** file from the [preview release](https://github.com/robrighter/SlimCharge/releases/tag/v0.1.0). GitHub's automatic source archives contain code only.
-2. Compare the output of the following command in PowerShell with the checksum file, then extract the ZIP. The executable is unsigned. A matching checksum checks file integrity, not publisher identity. If unsure, review and build the source.
-
-   ~~~powershell
-   Get-FileHash .\SlimCharge-0.1.0-arm64.zip -Algorithm SHA256
-   ~~~
-
+1. Download the source ZIP above and extract it. This preview is source-only.
+2. Follow [Build and test](#build-and-test) in the extracted project folder. The portable executable is `out\SlimCharge.exe`. You can copy it anywhere.
 3. Double-click **SlimCharge.exe** to see battery level, AC connection and charging activity. Normal launch is read-only. The display refreshes every three seconds.
 4. To apply a limit, connect the charger, close the app and right-click **SlimCharge.exe**. Choose **Run as administrator**, select **Protect** and read the confirmation before accepting.
 5. Watch for **Plugged in / Not charging** near 80%. A success message means the driver accepted the request. Windows does not report the configured thresholds back to SlimCharge.
