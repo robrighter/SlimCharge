@@ -7,6 +7,8 @@
 SlimCharge is a small, portable Windows app for the Snapdragon X Elite Yoga Slim 7x. It uses the Qualcomm driver already on the laptop. There is no installer, background service, scheduled task, telemetry or separate driver.
 
 > [!WARNING]
+> **Use SlimCharge at your own risk.** We make no guarantees that it will work, protect your battery, or restore previous settings. See the [license and risk notice](LICENSE).
+>
 > Experimental hardware control, tested on one laptop configuration. **Full mode is unverified on this model.** The limit may survive a restart or remain in effect after a driver update prevents further changes. There is no verified factory reset. If you depend on charging to 100%, wait before applying Protect.
 
 ## Why SlimCharge exists
